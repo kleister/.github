@@ -5,7 +5,7 @@
 node = "26"
 prek = "0.5.12"
 ruby = "4.0.6"
-terraform = "1.17.2"
+terraform = "1.17.3"
 tflint = "0.66.0"
 
 [settings.ruby]
